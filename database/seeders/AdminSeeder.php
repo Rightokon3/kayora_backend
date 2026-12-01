@@ -18,7 +18,7 @@ class AdminSeeder extends Seeder
                 'username' => 'SUP-0001',
                 'name' => 'Super Administrator',
                 'email' => 'superadmin@kayora.com',
-                'profile_picture' => '',
+                'profile_picture' => null,
                 'phone' => null,
                 'avatar_url' => null,
                 'department' => null,
